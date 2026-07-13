@@ -1,0 +1,261 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:280px;
+    height:100vh;
+    background:linear-gradient(180deg,#00153a,#00245f);
+    color:white;
+    position:fixed;
+    padding:25px;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.logo img{
+    width:180px;
+}
+
+.logo p{
+    margin-top:10px;
+    letter-spacing:2px;
+    color:#d6d6d6;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:12px 0;
+}
+
+.sidebar ul li a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:18px;
+    border-radius:15px;
+    transition:.3s;
+    font-size:18px;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li.active a{
+    background:#2563eb;
+}
+
+.sidebar i{
+    width:30px;
+}
+
+/* MAIN */
+
+.main{
+    margin-left:280px;
+    width:calc(100% - 280px);
+    padding:35px;
+}
+
+/* HEADER */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:55px;
+    color:#081c3d;
+}
+
+.header p{
+    margin-top:10px;
+    color:gray;
+    font-size:18px;
+}
+
+.profile{
+    font-size:20px;
+}
+
+.profile i{
+    margin-right:15px;
+    color:#2563eb;
+}
+
+/* CONTAINER */
+
+.container{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+/* FACILITY CARD */
+
+.facility-card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    display:flex;
+    gap:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+}
+
+.facility-card img{
+    width:320px;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.facility-info{
+    padding-top:15px;
+}
+
+.facility-info h2{
+    font-size:38px;
+    color:#081c3d;
+    margin-bottom:30px;
+}
+
+.info{
+    font-size:32px;
+    color:#2563eb;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.players{
+    font-size:28px;
+    color:#16a34a;
+    font-weight:bold;
+}
+
+/* BOOKING */
+
+.booking{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.booking h2{
+    margin-bottom:25px;
+    color:#081c3d;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:16px;
+}
+
+textarea{
+    margin-top:20px;
+    height:120px;
+    resize:none;
+}
+
+.payment{
+    display:flex;
+    gap:30px;
+    margin-top:20px;
+    margin-bottom:30px;
+}
+
+.payment label{
+    background:#f5f7fb;
+    padding:15px 25px;
+    border-radius:10px;
+}
+
+.confirm{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:#2563eb;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.confirm:hover{
+    background:#1d4ed8;
+}
+
+/* SUMMARY */
+
+.summary{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.summary h2{
+    margin-bottom:30px;
+    color:#081c3d;
+}
+
+.summary p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px)
+{
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    .facility-card{
+        flex-direction:column;
+    }
+
+    .facility-card img{
+        width:100%;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+}

@@ -1,0 +1,209 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#f4f7fc;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:260px;
+height:100vh;
+background:#081c3d;
+color:white;
+padding:30px;
+position:fixed;
+}
+
+.logo{
+text-align:center;
+margin-bottom:50px;
+}
+
+.logo p{
+margin-top:10px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+margin:15px 0;
+}
+
+.sidebar a{
+color:white;
+text-decoration:none;
+display:block;
+padding:15px;
+border-radius:10px;
+}
+
+.sidebar a:hover,
+.active a{
+background:#2563eb;
+}
+
+/* MAIN */
+
+.main{
+    margin-left:270px;
+    width:calc(100% - 270px);
+    padding:40px;
+}
+
+/* TOPBAR */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.topbar h1{
+    color:#081c3d;
+    font-size:42px;
+}
+
+.profile{
+    font-size:20px;
+    font-weight:600;
+}
+
+/* SEARCH */
+
+.search{
+    margin-bottom:25px;
+    display:flex;
+    gap:10px;
+}
+
+.search input{
+    width:350px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.search button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* TABLE */
+
+.table-box{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:18px;
+    text-align:left;
+}
+
+td{
+    padding:18px;
+    border-bottom:1px solid #eee;
+    vertical-align:middle;
+}
+
+tr:hover{
+    background:#f8fbff;
+}
+
+/* STATUS */
+
+.confirmed{
+    background:#dcfce7;
+    color:#15803d;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+.cancelled{
+    background:#fee2e2;
+    color:#dc2626;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+.completed{
+    background:#dbeafe;
+    color:#2563eb;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+/* ACTION BUTTONS */
+
+th:last-child,
+td:last-child{
+    min-width:240px;
+}
+
+.action-buttons{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.action-buttons a{
+    text-decoration:none !important;
+    color:white !important;
+    padding:10px 16px;
+    border-radius:8px;
+    font-size:14px;
+    font-weight:600;
+    display:inline-block;
+}
+
+.view{
+    background:#16a34a;
+}
+
+.edit{
+    background:#2563eb;
+}
+
+.cancel{
+    background:#ef4444;
+}
+
+.view:hover{
+    background:#15803d;
+}
+
+.edit:hover{
+    background:#1d4ed8;
+}
+
+.cancel:hover{
+    background:#dc2626;
+}

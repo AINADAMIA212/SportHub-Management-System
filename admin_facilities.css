@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI';
+}
+
+body{
+    display:flex;
+    background:#f4f7fc;
+}
+
+.sidebar{
+    width:270px;
+    height:100vh;
+    background:#081c3d;
+    color:white;
+    position:fixed;
+    padding:30px;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.logo p{
+    margin-top:10px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin:15px 0;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:15px;
+}
+
+.sidebar a:hover,
+.active a{
+    background:#2563eb;
+}
+
+.sidebar i{
+    width:30px;
+}
+
+.main{
+    margin-left:270px;
+    width:100%;
+    padding:40px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.topbar h1{
+    font-size:40px;
+    color:#081c3d;
+}
+
+.profile{
+    font-size:20px;
+}
+
+.toolbar{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.toolbar input{
+    padding:15px;
+    width:300px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.toolbar button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px 20px;
+    border-radius:10px;
+}
+
+.add{
+    background:#16a34a;
+    color:white;
+    padding:15px 20px;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.table-box{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:20px;
+    border-bottom:1px solid #eee;
+}
+
+.available{
+    background:#dcfce7;
+    color:#15803d;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.maintenance{
+    background:#fef3c7;
+    color:#b45309;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.full{
+    background:#dbeafe;
+    color:#2563eb;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.closed{
+    background:#fee2e2;
+    color:#dc2626;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.action{
+    white-space:nowrap;
+}
+
+.edit,
+.delete{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+.edit{
+    background:#2563eb;
+}
+
+.delete{
+    background:#ef4444;
+}
